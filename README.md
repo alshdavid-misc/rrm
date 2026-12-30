@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [alshlabs/binutils](https://github.com/alshlabs/binutils)**. This repository is no longer maintained and publishes no new releases.
+
 # Recursively Find and Remove 👓🔥
 
 This is a cross-platform utility that will recursively search a directory for files & folders with a specific name or names, find all occurrences then prompt you to delete them.
